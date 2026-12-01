@@ -8,6 +8,15 @@ pipeline {
             }
         }
 
+        stage('Création du livrable') {
+            steps {
+                dir('backend') {
+                    sh 'mvn clean package -DskipTests'
+                }
+                archiveArtifacts artifacts: 'backend/target/*.jar', fingerprint: true
+            }
+        }
+
         stage('Création de l\'image Docker') {
             steps {
                 dir('backend') {
