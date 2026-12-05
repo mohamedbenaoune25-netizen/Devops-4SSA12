@@ -32,6 +32,10 @@
     </scm>
     <properties>
         <java.version>17</java.version>
+
+<sonar.host.url>http://localhost:9000</sonar.host.url>
+        <sonar.login>sqp_47c8d7c3b4661c5ed2edbece807c08eb0c2d52</sonar.login>
+        <sonar.projectKey>studentmang-backend</sonar.projectKey>
     </properties>
     <dependencies>
         <dependency>
